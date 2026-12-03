@@ -382,7 +382,7 @@ namespace TireTraining
                     ? $"Lug nut {finishedNut} tightened. Wrench moved to nut {CurrentNutIndex + 1}."
                     : removingBolts
                     ? $"Lug nut {RemovedBolts} removed. Wrench moved to nut {currentBoltIndex + 1}."
-                    : $"Lug bolt {CompletedBolts} loosened. Wrench moved to bolt {currentBoltIndex + 1}.", this);
+                    : $"Lug nut {CompletedBolts} loosened. Wrench moved to nut {currentBoltIndex + 1}.", this);
             }
             else
             {
@@ -399,7 +399,7 @@ namespace TireTraining
                     ? "All five replacement lug nuts have been tightened one full turn."
                     : removingBolts
                     ? "All five lug nuts have been removed. Wrench returned to its original bench position; the wheel is ready to lift off."
-                    : "All five lug bolts have been loosened once.", this);
+                    : "All five lug nuts have been loosened once.", this);
             }
         }
 
@@ -871,7 +871,7 @@ namespace TireTraining
         private void MoveSnapZoneToCurrentBolt()
         {
             lugNutSnapZone.transform.position = CurrentSnapZonePosition;
-            Debug.Log($"Wrench snap zone moved to lug bolt {CurrentNutIndex + 1}.", this);
+            Debug.Log($"Wrench snap zone moved to lug nut {CurrentNutIndex + 1}.", this);
         }
 
         private Vector3 CurrentCarInitialSnapZonePosition => car != null

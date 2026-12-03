@@ -20,6 +20,12 @@ namespace TireTraining
         /// </summary>
         public static event Action<GameObject, bool> WrongWayChanged;
 
+        /// <summary>
+        /// Raised with the jack each time a wrong-way crank starts, never when
+        /// it clears. The bool is true when the active step lowers the car.
+        /// </summary>
+        public static event Action<GameObject, bool> WrongWayStarted;
+
         [DisplayName("Crank Jack")]
         public class EntityData : IConditionData
         {
@@ -126,6 +132,8 @@ namespace TireTraining
                     ? "Jack is being cranked the wrong way."
                     : "Jack wrong-way warning cleared.", jack);
                 WrongWayChanged?.Invoke(jack != null ? jack.gameObject : null, turningWrongWay);
+                if (turningWrongWay)
+                    WrongWayStarted?.Invoke(jack != null ? jack.gameObject : null, Data.LowerCar);
             }
         }
 

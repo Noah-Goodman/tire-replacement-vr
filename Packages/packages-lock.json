@@ -14,6 +14,19 @@
         "co.mindport.processengine": "1.0.0"
       }
     },
+    "com.convai.convai-sdk-for-unity": {
+      "version": "5.0.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.ugui": "2.0.0",
+        "com.unity.modules.ai": "1.0.0",
+        "com.unity.inputsystem": "1.19.0",
+        "com.unity.ai.inference": "2.2.1",
+        "com.unity.nuget.newtonsoft-json": "3.2.2"
+      },
+      "url": "https://packages.unity.com"
+    },
     "com.unity.2d.sprite": {
       "version": "1.0.0",
       "depth": 1,

@@ -22,47 +22,47 @@ MonoBehaviour:
     item: 1
     handoff: 1
   - chapter: 0
-    stepName: Place wrench on lug bolt 1
-    fetcherText: The Assembler is putting the wrench on the first lug bolt.
+    stepName: Place wrench on lug nut 1
+    fetcherText: The Assembler is putting the wrench on the first lug nut.
     assemblerText: 
     soloText: 
     item: 0
     handoff: 0
   - chapter: 0
-    stepName: Loosen lug bolt 1
-    fetcherText: The Assembler is loosening each lug bolt one turn. Next you bring
+    stepName: Loosen lug nut 1
+    fetcherText: The Assembler is loosening each lug nut one turn. Next you bring
       the screw jack.
     assemblerText: 
     soloText: 
     item: 0
     handoff: 0
   - chapter: 0
-    stepName: Loosen lug bolt 2
-    fetcherText: The Assembler is loosening each lug bolt one turn. Next you bring
+    stepName: Loosen lug nut 2
+    fetcherText: The Assembler is loosening each lug nut one turn. Next you bring
       the screw jack.
     assemblerText: 
     soloText: 
     item: 0
     handoff: 0
   - chapter: 0
-    stepName: Loosen lug bolt 3
-    fetcherText: The Assembler is loosening each lug bolt one turn. Next you bring
+    stepName: Loosen lug nut 3
+    fetcherText: The Assembler is loosening each lug nut one turn. Next you bring
       the screw jack.
     assemblerText: 
     soloText: 
     item: 0
     handoff: 0
   - chapter: 0
-    stepName: Loosen lug bolt 4
-    fetcherText: The Assembler is loosening each lug bolt one turn. Next you bring
+    stepName: Loosen lug nut 4
+    fetcherText: The Assembler is loosening each lug nut one turn. Next you bring
       the screw jack.
     assemblerText: 
     soloText: 
     item: 0
     handoff: 0
   - chapter: 0
-    stepName: Loosen lug bolt 5
-    fetcherText: The Assembler is loosening each lug bolt one turn. Next you bring
+    stepName: Loosen lug nut 5
+    fetcherText: The Assembler is loosening each lug nut one turn. Next you bring
       the screw jack.
     assemblerText: 
     soloText: 

@@ -21,6 +21,13 @@ namespace TireTraining
         /// </summary>
         public static event Action<GameObject, bool> WrongWayChanged;
 
+        /// <summary>
+        /// Raised with the wrench pivot each time a wrong-way turn starts,
+        /// never when it clears. The bool is true when the correct direction
+        /// for the active step is counterclockwise, false for clockwise.
+        /// </summary>
+        public static event Action<GameObject, bool> WrongWayStarted;
+
         [DisplayName("Turn Wrench Once")]
         public class EntityData : IConditionData
         {
@@ -37,7 +44,7 @@ namespace TireTraining
             public bool Counterclockwise { get; set; }
 
             [DataMember]
-            [DisplayName("Bolt number")]
+            [DisplayName("Lug nut number")]
             public int BoltNumber { get; set; }
 
             [DataMember]
@@ -226,9 +233,30 @@ namespace TireTraining
 
                 Data.IsTurningWrongWay = turningWrongWay;
                 Debug.Log(turningWrongWay
-                    ? $"Wrench is turning the wrong way on bolt {Data.BoltNumber}."
-                    : $"Wrench wrong-way warning cleared on bolt {Data.BoltNumber}.", pivotObject);
+                    ? $"Wrench is turning the wrong way on lug nut {Data.BoltNumber}."
+                    : $"Wrench wrong-way warning cleared on lug nut {Data.BoltNumber}.", pivotObject);
                 WrongWayChanged?.Invoke(pivotObject, turningWrongWay);
+                if (turningWrongWay)
+                {
+                    WrongWayStarted?.Invoke(pivotObject, CorrectIsCounterclockwise());
+                }
+            }
+
+            // Tightening is clockwise and unscrewing is counterclockwise,
+            // whatever the Counterclockwise box says on those passes.
+            private bool CorrectIsCounterclockwise()
+            {
+                if (Data.TighteningPass)
+                {
+                    return false;
+                }
+
+                if (Data.RemovalPass)
+                {
+                    return true;
+                }
+
+                return Data.Counterclockwise;
             }
         }
 

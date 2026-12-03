@@ -1,0 +1,13 @@
+{
+    "ffiTag": "livekit-ffi/v0.13.2",
+    "installed": [
+        {
+            "folder": "ffi-macos-arm64",
+            "sha256": "c2c03549a98ec267c920932934e36f51c5cdd75e981c451d05dc8ff60d02c375"
+        },
+        {
+            "folder": "ffi-android-arm64",
+            "sha256": "ae19d454ae90c044eab3d0dd9d53d2585a411a8c2e5f2beb77ad8c179abe557a"
+        }
+    ]
+}

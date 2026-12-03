@@ -26,8 +26,8 @@
         "Data": {
           "$id": "6",
           "$type": "VRBuilder.Core.Step+EntityData, VRBuilder.Core",
-          "Name": "Place wrench on lug bolt 1",
-          "Description": "Snap the wrench onto the highlighted first lug bolt.",
+          "Name": "Place wrench on lug nut 1",
+          "Description": "Snap the wrench onto the highlighted first lug nut.",
           "Behaviors": {
             "$id": "7",
             "$type": "VRBuilder.Core.BehaviorCollection, VRBuilder.Core",
@@ -284,8 +284,8 @@
         "Data": {
           "$id": "52",
           "$type": "VRBuilder.Core.Step+EntityData, VRBuilder.Core",
-          "Name": "Loosen lug bolt 1",
-          "Description": "Turn the snapped wrench counterclockwise one full turn. Then grab the wrench and lift it off the bolt.",
+          "Name": "Loosen lug nut 1",
+          "Description": "Turn the snapped wrench counterclockwise one full turn. Then grab the wrench and lift it off the nut.",
           "Behaviors": {
             "$id": "53",
             "$type": "VRBuilder.Core.BehaviorCollection, VRBuilder.Core",
@@ -466,8 +466,8 @@
         "Data": {
           "$id": "84",
           "$type": "VRBuilder.Core.Step+EntityData, VRBuilder.Core",
-          "Name": "Loosen lug bolt 2",
-          "Description": "Lift the wrench off bolt 1, snap it onto the next highlighted bolt, then turn it counterclockwise one full turn.",
+          "Name": "Loosen lug nut 2",
+          "Description": "Lift the wrench off nut 1, snap it onto the next highlighted nut, then turn it counterclockwise one full turn.",
           "Behaviors": {
             "$id": "85",
             "$type": "VRBuilder.Core.BehaviorCollection, VRBuilder.Core",
@@ -648,8 +648,8 @@
         "Data": {
           "$id": "116",
           "$type": "VRBuilder.Core.Step+EntityData, VRBuilder.Core",
-          "Name": "Loosen lug bolt 3",
-          "Description": "Lift the wrench off bolt 2, snap it onto the next highlighted bolt, then turn it counterclockwise one full turn.",
+          "Name": "Loosen lug nut 3",
+          "Description": "Lift the wrench off nut 2, snap it onto the next highlighted nut, then turn it counterclockwise one full turn.",
           "Behaviors": {
             "$id": "117",
             "$type": "VRBuilder.Core.BehaviorCollection, VRBuilder.Core",
@@ -830,8 +830,8 @@
         "Data": {
           "$id": "148",
           "$type": "VRBuilder.Core.Step+EntityData, VRBuilder.Core",
-          "Name": "Loosen lug bolt 4",
-          "Description": "Lift the wrench off bolt 3, snap it onto the next highlighted bolt, then turn it counterclockwise one full turn.",
+          "Name": "Loosen lug nut 4",
+          "Description": "Lift the wrench off nut 3, snap it onto the next highlighted nut, then turn it counterclockwise one full turn.",
           "Behaviors": {
             "$id": "149",
             "$type": "VRBuilder.Core.BehaviorCollection, VRBuilder.Core",
@@ -1012,8 +1012,8 @@
         "Data": {
           "$id": "180",
           "$type": "VRBuilder.Core.Step+EntityData, VRBuilder.Core",
-          "Name": "Loosen lug bolt 5",
-          "Description": "Lift the wrench off bolt 4, snap it onto the next highlighted bolt, then turn it counterclockwise one full turn.",
+          "Name": "Loosen lug nut 5",
+          "Description": "Lift the wrench off nut 4, snap it onto the next highlighted nut, then turn it counterclockwise one full turn.",
           "Behaviors": {
             "$id": "181",
             "$type": "VRBuilder.Core.BehaviorCollection, VRBuilder.Core",

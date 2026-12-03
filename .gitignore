@@ -61,3 +61,7 @@ sysinfo.txt
 # OS files
 .DS_Store
 Thumbs.db
+
+# Convai settings hold the API key
+Assets/Resources/ConvaiSettings.asset
+Assets/Resources/ConvaiSettings.asset.meta
